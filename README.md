@@ -1,0 +1,2 @@
+# .github
+CodeMind organization profile
