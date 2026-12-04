@@ -1,26 +1,43 @@
+[![CodeMind: career and job market intelligence for software engineers](https://jobs.codemind.site/brand/github/codemind-banner.jpg)](https://jobs.codemind.site/?utm_source=github-org)
+
 # CodeMind
 
-Software engineering jobs from employers' own career sites, and the tools to apply to them with confidence.
+Career and job market intelligence for software engineers. CodeMind reads jobs from employers' own career sites every day, checks them, and shows what the market pays and asks for, so you spend your time on the jobs worth applying to.
 
 **[jobs.codemind.site](https://jobs.codemind.site/?utm_source=github-org)** · [@CodeMindAIJob on X](https://x.com/CodeMindAIJob)
+
+| This week | |
+|:--|--:|
+| Open US software jobs on CodeMind | **60,445** |
+| New US software jobs in the last 7 days | **3,902** |
+| Employers hiring, read from their own career sites | **1,647** |
+| Remote jobs open to people in the US | **20%** |
+| Jobs that state a salary | **72%** |
+
+_Counted from CodeMind's jobs on December 4, 2026 and recounted twice a day._
 
 ## Repositories
 
 | Repository | What it is |
 |:--|:--|
-| 🇺🇸 **[software-jobs-us](https://github.com/codemind-hq/software-jobs-us)** | US software engineering jobs from the last 7 days, updated twice a day: remote, hybrid and on-site, with salaries and direct apply links. ⭐ Star it to come back to new jobs. |
-| 🧠 **[codemind-ai](https://github.com/codemind-hq/codemind-ai)** | The AI code behind CodeMind Jobs: ATS scoring, resume tailoring, cover letters, resume parsing and job posting enrichment. Every prompt pinned by tests. |
+| **[software-jobs-us](https://github.com/codemind-hq/software-jobs-us)** | Software Engineering Jobs in the US: the last 7 days of jobs from employers' own career sites, with salaries, skills and direct apply links. Updated twice a day. |
+| **[codemind-ai](https://github.com/codemind-hq/codemind-ai)** | The AI code behind CodeMind Jobs: ATS scoring, resume tailoring, cover letters, resume parsing and job posting enrichment, every prompt pinned by tests. |
+
+If a list saves you time, ⭐ star it so it stays in your GitHub stars, and [follow CodeMind](https://github.com/codemind-hq) to see new lists as they launch.
 
 ## For developers
 
-- [Browse US software jobs](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-org): fresh jobs from company career pages, refreshed every day
-- [Check your resume for free](https://jobs.codemind.site/ats-checker?utm_source=github-org): an ATS score against any job, with what to fix
-- [Verified Talent](https://jobs.codemind.site/verified-talent?utm_source=github-org): get introduced to hiring teams directly
+- [Browse software jobs](https://jobs.codemind.site/?utm_source=github-org): fresh jobs from company career pages, refreshed every day.
+- [Career Insights](https://jobs.codemind.site/career-insights?utm_source=github-org): salaries, in-demand skills and hiring trends by role and country.
+- [Free ATS resume checker](https://jobs.codemind.site/ats-checker?utm_source=github-org): how an applicant tracking system reads your resume against a job, and what to fix.
+- [Direct Jobs](https://jobs.codemind.site/direct-jobs?utm_source=github-org): jobs employers post on CodeMind themselves.
+- [Verified Talent](https://jobs.codemind.site/verified-talent?utm_source=github-org): get introduced to hiring teams directly.
+- [Developer API](https://jobs.codemind.site/developers?utm_source=github-org): CodeMind's job data in your own app.
 
 ## For employers
 
-- [Hire verified engineers](https://jobs.codemind.site/verified-candidates?utm_source=github-org): candidates matched to your open roles
-- [Post a job on CodeMind](https://jobs.codemind.site/employers?utm_source=github-org)
+- [Hire verified engineers](https://jobs.codemind.site/verified-candidates?utm_source=github-org) matched to your open roles.
+- [Post a job on CodeMind](https://jobs.codemind.site/employers?utm_source=github-org).
 
 ## Contact
 
