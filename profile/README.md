@@ -10,7 +10,7 @@ CodeMind reads jobs from employers' own career sites every day and checks each o
 
 | This week | |
 |:--|--:|
-| Open US software jobs on CodeMind | **60,417** |
+| Open US software jobs on CodeMind | **60,416** |
 | New US software jobs in the last 7 days | **3,912** |
 | Employers hiring, read from their own career sites | **1,647** |
 | Remote jobs open to people in the US | **20%** |
@@ -25,6 +25,7 @@ _Counted from CodeMind's jobs on December 4, 2026 and recounted twice a day._
 | **[software-jobs-us](https://github.com/codemind-hq/software-jobs-us)** | Software Engineering Jobs in the US: the last 7 days of jobs from employers' own career sites, with salaries, skills and direct apply links. Updated twice a day. |
 | **[remote-software-jobs](https://github.com/codemind-hq/remote-software-jobs)** | Remote Software Engineering Jobs: the last 7 days of jobs from employers' own career sites, with salaries, skills and direct apply links. Updated twice a day. |
 | **[new-grad-software-jobs](https://github.com/codemind-hq/new-grad-software-jobs)** | New Grad Software Engineering Jobs and Internships: the last 14 days of jobs from employers' own career sites, with salaries, skills and direct apply links. Updated twice a day. |
+| **[software-engineering-market-data](https://github.com/codemind-hq/software-engineering-market-data)** | Software engineering job market statistics as CSV: salaries by role and level, hiring by role and country, skills demand and remote work. Updated daily, free to reuse under CC BY 4.0. |
 | **[codemind-ai](https://github.com/codemind-hq/codemind-ai)** | The AI code behind CodeMind Jobs: ATS scoring, resume tailoring, cover letters, resume parsing and job posting enrichment, every prompt pinned by tests. |
 
 If a list saves you time, ⭐ star it so it stays in your GitHub stars, and [follow CodeMind](https://github.com/codemind-hq) to see new lists as they launch.
