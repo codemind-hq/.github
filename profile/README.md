@@ -2,15 +2,17 @@
 
 # CodeMind
 
-Career and job market intelligence for software engineers. CodeMind reads jobs from employers' own career sites every day, checks them, and shows what the market pays and asks for, so you spend your time on the jobs worth applying to.
+Career and job market intelligence for software engineers. Fresh developer jobs, salary insights, AI-powered resume tools and job market data.
+
+CodeMind reads jobs from employers' own career sites every day and checks each one, so the numbers below come from real postings, not job board reposts.
 
 **[jobs.codemind.site](https://jobs.codemind.site/?utm_source=github-org)** · [@CodeMindAIJob on X](https://x.com/CodeMindAIJob)
 
 | This week | |
 |:--|--:|
-| Open US software jobs on CodeMind | **60,445** |
-| New US software jobs in the last 7 days | **3,902** |
-| Employers hiring, read from their own career sites | **1,647** |
+| Open US software jobs on CodeMind | **60,427** |
+| New US software jobs in the last 7 days | **3,905** |
+| Employers hiring, read from their own career sites | **1,646** |
 | Remote jobs open to people in the US | **20%** |
 | Jobs that state a salary | **72%** |
 
@@ -29,6 +31,7 @@ If a list saves you time, ⭐ star it so it stays in your GitHub stars, and [fol
 
 - [Browse software jobs](https://jobs.codemind.site/?utm_source=github-org): fresh jobs from company career pages, refreshed every day.
 - [Career Insights](https://jobs.codemind.site/career-insights?utm_source=github-org): salaries, in-demand skills and hiring trends by role and country.
+- [Research reports](https://jobs.codemind.site/reports?utm_source=github-org): original studies of the software job market, such as what job application forms ask.
 - [Free ATS resume checker](https://jobs.codemind.site/ats-checker?utm_source=github-org): how an applicant tracking system reads your resume against a job, and what to fix.
 - [Direct Jobs](https://jobs.codemind.site/direct-jobs?utm_source=github-org): jobs employers post on CodeMind themselves.
 - [Verified Talent](https://jobs.codemind.site/verified-talent?utm_source=github-org): get introduced to hiring teams directly.
