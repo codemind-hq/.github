@@ -24,6 +24,7 @@ _Counted from CodeMind's jobs on December 4, 2026 and recounted twice a day._
 |:--|:--|
 | **[software-jobs-us](https://github.com/codemind-hq/software-jobs-us)** | Software Engineering Jobs in the US: the last 7 days of jobs from employers' own career sites, with salaries, skills and direct apply links. Updated twice a day. |
 | **[remote-software-jobs](https://github.com/codemind-hq/remote-software-jobs)** | Remote Software Engineering Jobs: the last 7 days of jobs from employers' own career sites, with salaries, skills and direct apply links. Updated twice a day. |
+| **[worldwide-remote-jobs](https://github.com/codemind-hq/worldwide-remote-jobs)** | Worldwide Remote Software Engineering Jobs: the last 30 days of remote jobs explicitly open to candidates from any country, verified against employers' own postings. Updated twice a day. |
 | **[new-grad-software-jobs](https://github.com/codemind-hq/new-grad-software-jobs)** | New Grad Software Engineering Jobs and Internships: the last 14 days of jobs from employers' own career sites, with salaries, skills and direct apply links. Updated twice a day. |
 | **[software-engineering-market-data](https://github.com/codemind-hq/software-engineering-market-data)** | Software engineering job market statistics as CSV: salaries by role and level, hiring by role and country, skills demand and remote work. Updated daily, free to reuse under CC BY 4.0. |
 | **[codemind-ai](https://github.com/codemind-hq/codemind-ai)** | The AI code behind CodeMind Jobs: ATS scoring, resume tailoring, cover letters, resume parsing and job posting enrichment, every prompt pinned by tests. |
@@ -33,6 +34,7 @@ If a list saves you time, ⭐ star it so it stays in your GitHub stars, and [fol
 ## For developers
 
 - [Browse software jobs](https://jobs.codemind.site/?utm_source=github-org): fresh jobs from company career pages, refreshed every day.
+- [Worldwide remote jobs](https://jobs.codemind.site/?workplace=remote&country=Worldwide&utm_source=github-org): remote software engineering jobs explicitly open to candidates worldwide.
 - [Career Insights](https://jobs.codemind.site/career-insights?utm_source=github-org): salaries, in-demand skills and hiring trends by role and country.
 - [Research reports](https://jobs.codemind.site/reports?utm_source=github-org): original studies of the software job market, such as what job application forms ask.
 - [Free ATS resume checker](https://jobs.codemind.site/ats-checker?utm_source=github-org): how an applicant tracking system reads your resume against a job, and what to fix.
