@@ -10,13 +10,13 @@ CodeMind reads jobs from employers' own career sites every day and checks each o
 
 | This week | |
 |:--|--:|
-| Open US software jobs on CodeMind | **48,724** |
-| New US software jobs in the last 7 days | **2,566** |
-| Employers hiring, read from their own career sites | **1,229** |
-| Remote jobs open to people in the US | **22%** |
+| Open US software jobs on CodeMind | **48,659** |
+| New US software jobs in the last 7 days | **2,187** |
+| Employers hiring, read from their own career sites | **1,070** |
+| Remote jobs open to people in the US | **23%** |
 | Jobs that state a salary | **70%** |
 
-_Counted from CodeMind's jobs on December 25, 2026 and recounted twice a day._
+_Counted from CodeMind's jobs on December 26, 2026 and recounted twice a day._
 
 ## Repositories
 
